@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTTH</title>
+</head>
+
+<body>
+    <script>
+        let tenSach = prompt("Nhập tên sách");
+        let tenTacGia = prompt("Nhập tên tác giả");
+        let year = Number(prompt("Năm xuất bản"));
+        let price = Number(prompt("Giá tiền một cuốn"));
+        let soLuong = Number(prompt("Số lượng nhập kho"));
+        tenSach = tenSach.trim().toUpperCase();
+        tenTacGia = tenTacGia.toUpperCase();
+        let maTacGia = tenTacGia.substring(0, 3);
+        let soNgauNhienID = Math.floor(Math.random() * 1000) + 1;
+        let maSach = `${maTacGia}${year}-${soNgauNhienID}`;
+        const namHienTai = 2026;
+        let bookAge = namHienTai - year;
+        let total = price * soLuong;
+        console.log(`
+            Mã sách: ${maSach}
+            Tên sách: ${tenSach}
+            Tác giả: ${tenTacGia}
+            Năm xuất bản: ${year}
+            Tuổi sách: ${bookAge} năm
+            Tổng giá trị: ${total} VNĐ
+            `);
+    </script>
+</body>
+
+</html>
